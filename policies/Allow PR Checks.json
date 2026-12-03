@@ -1,0 +1,27 @@
+{
+  "id": 21602,
+  "name": "Allow PR Checks",
+  "target": "actions",
+  "source_type": "Repository",
+  "source": "heathcliff26/predictable-path-provisioner",
+  "enforcement": "active",
+  "conditions": {
+    "workflow_path": {
+      "exclude": [],
+      "include": [
+        ".github/workflows/pr.yaml"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "type": "restrict_action_events",
+      "parameters": {
+        "allowed_events": [
+          "pull_request_target"
+        ]
+      }
+    }
+  ],
+  "bypass_actors": []
+}
