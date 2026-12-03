@@ -81,7 +81,7 @@ spec:
                 cp -r -n ${OUTPUT_DIR}/${cluster}/* ${OUTPUT_DIR}/manifests/
               done
 
-              cat <<EOF > "${OUTPUT_DIR}/Dockerfile"
+              cat <<EOF > "${OUTPUT_DIR}/Containerfile"
               FROM ghcr.io/heathcliff26/simple-fileserver:latest
 
               LABEL org.opencontainers.image.source="https://github.com/heathcliff26/infra" \

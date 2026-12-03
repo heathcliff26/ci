@@ -3,8 +3,10 @@
   customManagers: [
     {
       customType: 'regex',
-      description: 'Extract Dockerfile dependencies from Enviroment Variables',
+      description: 'Extract Containerfile dependencies from Enviroment Variables',
       managerFilePatterns: [
+        '/(^|/)Containerfile$/',
+        '/(^|/)Containerfile\\.[^/]*$/',
         '/(^|/)Dockerfile$/',
         '/(^|/)Dockerfile\\.[^/]*$/',
       ],
