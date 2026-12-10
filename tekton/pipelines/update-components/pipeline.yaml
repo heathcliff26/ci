@@ -44,7 +44,7 @@ spec:
           mountPath: /home/runner/repo
         steps:
           - name: update
-            image: ghcr.io/heathcliff26/runner:13.8.202611260557@sha256:a54a5e5d56416cda3359996d85f50fac5270e09ddc3d61943ab3e84e2c0c6346
+            image: ghcr.io/heathcliff26/runner:13.8.202612101800@sha256:1598967fba00638a4c69d3ae479045d480b8fa13b0a9c95f9ac05ff4c2447e64
             timeout: 15m
             env:
               - name: REPO_DIR
