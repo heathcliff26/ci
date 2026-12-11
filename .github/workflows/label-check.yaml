@@ -11,7 +11,7 @@ jobs:
       pull-requests: read
     steps:
       - name: Check labels
-        uses: agilepathway/label-checker@74b3faae7e17324d0f27064e74235a6603986dd0 # v2.1.14
+        uses: agilepathway/label-checker@769886eb68aeb0160b80c4b8ab5445cadf0c38c7 # v2.1.22
         with:
           repo_token: ${{ github.token }}
           none_of: do-not-merge,hold
