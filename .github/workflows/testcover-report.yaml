@@ -81,6 +81,12 @@ jobs:
         if: ${{ github.event_name != 'pull_request' && github.event_name != 'merge_group' }}
         run: |
           set -e
+
+          echo "Cleanup old files"
+          cd "${GITHUB_WORKSPACE}/gh-pages/"
+          rm -rf index.html coverage.json bulma.min.css src badges
+
+          echo "Copy new files"
           cp -r ${GITHUB_WORKSPACE}/target/coverage/html/* ${GITHUB_WORKSPACE}/gh-pages/
 
       - name: Commit changes
