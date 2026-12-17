@@ -31,7 +31,7 @@ spec:
       mountPath: /workspaces/repo
   steps:
     - name: pr
-      image: ghcr.io/heathcliff26/gh-utility:v0.2.1@sha256:e61a70e1dbf8240a37c96f6c638b9841c99df31d7b3b1e935be0682099938701
+      image: ghcr.io/heathcliff26/gh-utility:v0.2.2@sha256:00cad4e811f28b661e1241c418bdf1f2e9e4902daf3e6904fb68178b807ccd9d
       timeout: 5m
       env:
         - name: GITHUB_TOKEN
