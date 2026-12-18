@@ -17,8 +17,7 @@ jobs:
     permissions:
       contents: read
     outputs:
-      languages: "${{ steps.detect.outputs.languages }}"
-      buildmode: "${{ steps.detect.outputs.buildmode }}"
+      matrix: "${{ steps.detect.outputs.matrix }}"
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -28,22 +27,17 @@ jobs:
         run: |
           set -e
 
-          languages='["actions"'
-          buildmode='["none"'
+          matrix='[{"language":"actions","build-mode":"none"}'
 
           if [ -f go.mod ]; then
-            languages+=', "go"'
-            buildmode+=', "autobuild"'
+            matrix+=',{"language":"go","build-mode":"autobuild"}'
           fi
           if [ -f Cargo.toml ]; then
-            languages+=', "rust"'
-            buildmode+=', "autobuild"'
+            matrix+=',{"language":"rust","build-mode":"autobuild"}'
           fi
 
-          languages+=']'
-          echo "languages=${languages}" >> "$GITHUB_OUTPUT"
-          buildmode+=']'
-          echo "buildmode=${buildmode}" >> "$GITHUB_OUTPUT"
+          matrix+=']'
+          echo "matrix=${matrix}" >> "$GITHUB_OUTPUT"
 
   analyze:
     name: Analyze (${{ matrix.language }})
@@ -58,8 +52,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        language: ${{ fromJSON(needs.detect.outputs.languages) }}
-        build-mode: ${{ fromJSON(needs.detect.outputs.buildmode) }}
+        include: ${{ fromJSON(needs.detect.outputs.matrix) }}
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
