@@ -17,6 +17,7 @@ on:
       - .vscode/*
       - .golangci.yml
       - renovate/configs/*
+      - other/*
 
 jobs:
   sync:
