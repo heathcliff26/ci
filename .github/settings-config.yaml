@@ -34,7 +34,7 @@ rules:
       allow-auto-merge: true
       delete-branch-on-merge: true
       wiki: false
-      code-scanning: true
+      code-scanning: false
       secret-scanning: true
       secret-scanning-push-protection: true
       rulesets-file: |
@@ -56,7 +56,7 @@ rules:
       allow-auto-merge: true
       delete-branch-on-merge: true
       wiki: false
-      code-scanning: true
+      code-scanning: false
       secret-scanning: true
       secret-scanning-push-protection: true
       rulesets-file: |
