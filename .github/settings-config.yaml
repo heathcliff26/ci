@@ -34,12 +34,11 @@ rules:
       allow-auto-merge: true
       delete-branch-on-merge: true
       wiki: false
-      code-scanning: true
+      code-scanning: false
       secret-scanning: true
       secret-scanning-push-protection: true
       rulesets-file: |
         rulesets/Cerberus.json
-        rulesets/CodeQL.json
         rulesets/Common Rules.json
         rulesets/Copilot Review.json
         rulesets/PR Check.json
@@ -56,12 +55,11 @@ rules:
       allow-auto-merge: true
       delete-branch-on-merge: true
       wiki: false
-      code-scanning: true
+      code-scanning: false
       secret-scanning: true
       secret-scanning-push-protection: true
       rulesets-file: |
         rulesets/Cerberus.json
-        rulesets/CodeQL.json
         rulesets/Copilot Review.json
         rulesets/PR Check.json
       delete-unmanaged-rulesets: true

@@ -33,6 +33,12 @@ group:
         dest: .github/release.yaml
       - source: .github/workflows/pr.yaml
         dest: .github/workflows/pr.yaml
+      - source: other/codeql.yaml
+        dest: .github/workflows/codeql.yaml
+      - source: other/editorconfig-check.yaml
+        dest: .github/workflows/editorconfig-check.yaml
+      - source: other/renovate-config-validator.yaml
+        dest: .github/workflows/renovate-config-validator.yaml
 
   - repos: |
       heathcliff26/infra@main
@@ -41,6 +47,12 @@ group:
         dest: .vscode/extensions.json
       - source: .github/workflows/pr.yaml
         dest: .github/workflows/pr.yaml
+      - source: other/codeql.yaml
+        dest: .github/workflows/codeql.yaml
+      - source: other/editorconfig-check.yaml
+        dest: .github/workflows/editorconfig-check.yaml
+      - source: other/renovate-config-validator.yaml
+        dest: .github/workflows/renovate-config-validator.yaml
 
   - repos: |
       heathcliff26/cultures-trainer@main
