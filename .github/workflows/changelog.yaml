@@ -47,11 +47,11 @@ jobs:
         run: |
           set -e
           git-cliff \
-            --config-url https://raw.githubusercontent.com/heathcliff26/ci/refs/heads/main/git-cliff/cliff.toml \
+            --config-url https://raw.githubusercontent.com/heathcliff26/ci/refs/heads/main/other/cliff.toml \
             --output ${{ inputs.file }}
           last_version="$(grep -m 1 Version ${{ inputs.file }} | awk '{printf $2}')"
           git-cliff \
-            --config-url https://raw.githubusercontent.com/heathcliff26/ci/refs/heads/main/git-cliff/cliff.toml \
+            --config-url https://raw.githubusercontent.com/heathcliff26/ci/refs/heads/main/other/cliff.toml \
             --prepend ${{ inputs.file }} \
             --tag ${{ inputs.tag }} \
             "${last_version}..HEAD"
