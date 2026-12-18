@@ -33,7 +33,7 @@ jobs:
             matrix+=',{"language":"go","build-mode":"autobuild"}'
           fi
           if [ -f Cargo.toml ]; then
-            matrix+=',{"language":"rust","build-mode":"autobuild"}'
+            matrix+=',{"language":"rust","build-mode":"none"}'
           fi
 
           matrix+=']'
