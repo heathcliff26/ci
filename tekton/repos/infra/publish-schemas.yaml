@@ -32,7 +32,7 @@ spec:
           mountPath: /home/runner/output
         steps:
           - name: extract
-            image: ghcr.io/heathcliff26/runner:13.8.202612171814@sha256:198c056d0197eaccc590f0f3dd871fcd95d1d9d6557715d3c95e54ff3a289c3f
+            image: ghcr.io/heathcliff26/runner:13.8.202612202145@sha256:6ff8f91fd2846126ed5b4a81f3fa25880e9325e0e8b2a7e1aa9d0b60beeeb76c
             timeout: 15m
             env:
               - name: KUBECONFIG
@@ -66,7 +66,7 @@ spec:
           mountPath: /home/runner/output
         steps:
           - name: combine
-            image: ghcr.io/heathcliff26/runner:13.8.202612171814@sha256:198c056d0197eaccc590f0f3dd871fcd95d1d9d6557715d3c95e54ff3a289c3f
+            image: ghcr.io/heathcliff26/runner:13.8.202612202145@sha256:6ff8f91fd2846126ed5b4a81f3fa25880e9325e0e8b2a7e1aa9d0b60beeeb76c
             timeout: 5m
             env:
               - name: OUTPUT_DIR
@@ -102,7 +102,7 @@ spec:
           mountPath: /home/runner/output
         steps:
           - name: push
-            image: ghcr.io/heathcliff26/runner:13.8.202612171814@sha256:198c056d0197eaccc590f0f3dd871fcd95d1d9d6557715d3c95e54ff3a289c3f
+            image: ghcr.io/heathcliff26/runner:13.8.202612202145@sha256:6ff8f91fd2846126ed5b4a81f3fa25880e9325e0e8b2a7e1aa9d0b60beeeb76c
             timeout: 15m
             env:
               - name: OUTPUT_DIR
