@@ -24,7 +24,7 @@ spec:
       description: The generated summary of the scan result
   steps:
     - name: lychee
-      image: docker.io/lycheeverse/lychee:0.24.2
+      image: docker.io/lycheeverse/lychee:0.25.0
       timeout: 5m
       env:
         - name: GITHUB_TOKEN
